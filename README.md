@@ -129,15 +129,15 @@ The point is transformed into real-world coordinates, and its displacement betwe
 
 The calculation is based on:
 
-\[
+$$
 v = \frac{\sqrt{(\Delta x)^2+(\Delta y)^2}}{\Delta t}
-\]
+$$
 
 The resulting speed in meters per second is converted into kilometres per hour:
 
-\[
-v_{km/h}=v_{m/s}\times 3.6
-\]
+$$
+v_{km/h} = v_{m/s} \times 3.6
+$$
 
 ### 4. Speed Smoothing
 
